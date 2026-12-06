@@ -1,20 +1,25 @@
 # HYN
 
-## Profil Keterampilan
+## Tentang Perusahaan
 
-Saya memiliki keahlian dalam:
-- **Termux**: Automasi shell, skrip, dan pengelolaan paket pada Android.
-- **Java**: Pengembangan aplikasi Android, backend Spring, dan library open-source.
-- **C++**: Pengembangan sistem, library performa tinggi, dan permainan.
-- **Lua**: Scripting untuk game engine, plugin, dan automasi.
-- **dll** (Dynamic Link Libraries): Pembuatan dan pemanfaatan modul eksternal pada Windows.
+**HYN** adalah perusahaan teknologi inovatif yang bergerak di bidang pengembangan perangkat lunak, otomatisasi, dan solusi mobile. Kami fokus pada:
+- Pengembangan aplikasi Android berbasis Termux dan Kotlin.
+- Solusi backend Java dan Spring.
+- Performa tinggi dengan C++ untuk sistem kritis.
+- Scripting fleksibel menggunakan Lua.
+- Integrasi modul DLL untuk Windows.
 
-## Tampilkan Gambar Aplikasi
+## Visi & Misi
 
-Berikut adalah contoh tampilan aplikasi yang saya buat:
+- **Visi:** Menjadi pionir dalam solusi teknologi yang mudah diakses dan dapat diotomatisasi.
+- **Misi:** Memberikan produk berkualitas tinggi, meningkatkan produktivitas pengguna, dan mendukung komunitas open‑source.
 
-![App Screenshot](https://via.placeholder.com/300x200)
+## Kontak
+
+- **Website:** https://hyn.tech
+- **Email:** contact@hyn.tech
+- **GitHub:** https://github.com/honysepele/hyn
 
 ---
 
-> **Catatan**: Untuk melihat screenshot asli, silakan lihat folder `assets`.
+*Repository ini menampilkan profil perusahaan serta proyek‑proyek open‑source yang kami kembangkan.*
