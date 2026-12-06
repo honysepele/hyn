@@ -1,22 +1,20 @@
-# Hyn
+# HYN
 
-## 𐰊𐰚 𐰑𐰃𐰛𐰤
+## Profil Keterampilan
 
-𐰩𐰃 𐰍𐰏𐰆 𐰔𐰚 𐰃𐰃𐰐 𐰛𐰚 𐰉𐰢 𐰢𐰛𐰃 𐰺𐰃𐰖 𐰃𐰛 𐰪𐰚 𐰓𐰃 𐰢𐰚𐰂𐰀𐰬.
+Saya memiliki keahlian dalam:
+- **Termux**: Automasi shell, skrip, dan pengelolaan paket pada Android.
+- **Java**: Pengembangan aplikasi Android, backend Spring, dan library open-source.
+- **C++**: Pengembangan sistem, library performa tinggi, dan permainan.
+- **Lua**: Scripting untuk game engine, plugin, dan automasi.
+- **dll** (Dynamic Link Libraries): Pembuatan dan pemanfaatan modul eksternal pada Windows.
 
-- **𐰇𐰃𐰤𐰃𐰙**: honysepele
-- **𐰪𐰃𐰟𐰏**: swenyd, norwd
-- **𐰖𐰍𐰂**: 𐰽𐰂𐰛
-- **𐰏𐰆𐰃𐰍𐰤𐰏**: 0
-- **𐰂𐰤𐰃𐰜𐰃**: 1
-- **𐰀𐰃𐰚𐰃𐰔𐰛**: 2
+## Tampilkan Gambar Aplikasi
 
-𐰏𐰆𐰃 𐰆𐰈 𐰛𐰇 𐰂𐰤𐰏𐰆𐰚 𐰊𐰇𐰇, 𐰺𐰤 𐰑𐰃𐰛𐰤.
+Berikut adalah contoh tampilan aplikasi yang saya buat:
 
-### 𐰊𐰃𐰣𐰈
-
-𐰍𐰂𐰖 𐰢𐰂𐰤 𐰞𐰂𐰛 𐰂𐰈𐰤, 𐰖𐰝𐰈𐰖.
+![App Screenshot](https://via.placeholder.com/300x200)
 
 ---
 
-𐰶𐰃𐰞𐰆 𐰋𐰍 𐰆𐰗𐰔𐰢
+> **Catatan**: Untuk melihat screenshot asli, silakan lihat folder `assets`.
