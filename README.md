@@ -1,10 +1,12 @@
-# HYN — Official Website
+# HYN — Hybrid Yaksa Network
 
-Website resmi HYN, dibuat dengan HTML, CSS, dan JavaScript murni tanpa proses build atau dependensi framework.
+**HYN** adalah singkatan dari **Hybrid Yaksa Network**. Website resmi HYN dibuat dengan HTML, CSS, dan JavaScript murni tanpa proses build atau dependensi framework.
+
+
 
 ## Tentang HYN
 
-**HYN** berfokus pada pengembangan perangkat lunak, solusi mobile, sistem backend, dan otomatisasi.
+**Hybrid Yaksa Network (HYN)** berfokus pada pengembangan perangkat lunak, solusi mobile, sistem backend, dan otomatisasi.
 
 - **Visi:** Menghadirkan solusi teknologi yang mudah diakses dan dapat diotomatisasi.
 - **Misi:** Menghasilkan produk berkualitas, meningkatkan produktivitas, dan mendukung ekosistem open-source.
