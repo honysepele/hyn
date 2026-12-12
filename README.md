@@ -2,8 +2,6 @@
 
 **HYN** adalah singkatan dari **Hybrid Yaksa Network**. Website resmi HYN dibuat dengan HTML, CSS, dan JavaScript murni tanpa proses build atau dependensi framework.
 
-
-
 ## Tentang HYN
 
 **Hybrid Yaksa Network (HYN)** berfokus pada pengembangan perangkat lunak, solusi mobile, sistem backend, dan otomatisasi.
@@ -18,9 +16,8 @@ Cukup buka `index.html` di browser. Tidak diperlukan instalasi paket atau proses
 ## Publikasikan dengan GitHub Pages
 
 1. Buka **Settings → Pages** pada repository.
-2. Pada **Build and deployment**, pilih **Deploy from a branch**.
-3. Pilih branch **main** dan folder **/(root)**.
-4. Simpan. GitHub Pages akan menerbitkan website dari `index.html`.
+2. Pada **Build and deployment → Source**, pilih **GitHub Actions**.
+3. Simpan. Workflow `.github/workflows/pages.yml` akan membangun dan menerbitkan website setiap ada perubahan pada branch `main`.
 
 ## Struktur
 
