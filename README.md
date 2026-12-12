@@ -1,25 +1,38 @@
-# HYN
+# HYN — Official Website
 
-## Tentang Perusahaan
+Website resmi HYN, dibuat dengan HTML, CSS, dan JavaScript murni tanpa proses build atau dependensi framework.
 
-**HYN** adalah perusahaan teknologi inovatif yang bergerak di bidang pengembangan perangkat lunak, otomatisasi, dan solusi mobile. Kami fokus pada:
-- Pengembangan aplikasi Android berbasis Termux dan Kotlin.
-- Solusi backend Java dan Spring.
-- Performa tinggi dengan C++ untuk sistem kritis.
-- Scripting fleksibel menggunakan Lua.
-- Integrasi modul DLL untuk Windows.
+## Tentang HYN
 
-## Visi & Misi
+**HYN** berfokus pada pengembangan perangkat lunak, solusi mobile, sistem backend, dan otomatisasi.
 
-- **Visi:** Menjadi pionir dalam solusi teknologi yang mudah diakses dan dapat diotomatisasi.
-- **Misi:** Memberikan produk berkualitas tinggi, meningkatkan produktivitas pengguna, dan mendukung komunitas open‑source.
+- **Visi:** Menghadirkan solusi teknologi yang mudah diakses dan dapat diotomatisasi.
+- **Misi:** Menghasilkan produk berkualitas, meningkatkan produktivitas, dan mendukung ekosistem open-source.
+
+## Jalankan secara lokal
+
+Cukup buka `index.html` di browser. Tidak diperlukan instalasi paket atau proses kompilasi.
+
+## Publikasikan dengan GitHub Pages
+
+1. Buka **Settings → Pages** pada repository.
+2. Pada **Build and deployment**, pilih **Deploy from a branch**.
+3. Pilih branch **main** dan folder **/(root)**.
+4. Simpan. GitHub Pages akan menerbitkan website dari `index.html`.
+
+## Struktur
+
+```
+hyn/
+├── index.html   # Website utama (HTML, CSS, JavaScript)
+└── README.md    # Dokumentasi proyek
+```
 
 ## Kontak
 
-- **Website:** https://hyn.tech
-- **Email:** contact@hyn.tech
-- **GitHub:** https://github.com/honysepele/hyn
+- Email: [contact@hyn.tech](mailto:contact@hyn.tech)
+- GitHub: https://github.com/honysepele/hyn
 
 ---
 
-*Repository ini menampilkan profil perusahaan serta proyek‑proyek open‑source yang kami kembangkan.*
+© HYN. All rights reserved.
